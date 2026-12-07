@@ -1,0 +1,1247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maxwell Duedu | Senior Software Developer Candidate</title>
+    <meta
+      name="description"
+      content="Maxwell Duedu is a Ghana-based software engineer building reliable production systems across APIs, cloud infrastructure, databases, testing, and open infrastructure."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --bg: #f9f8f4;
+        --surface: #ffffff;
+        --ink: #1a1a18;
+        --ink-2: #52524e;
+        --ink-3: #98988e;
+        --line: #e6e5df;
+        --serif: "DM Serif Display", Georgia, serif;
+        --sans: "DM Sans", system-ui, sans-serif;
+        --max: 800px;
+        --gap: clamp(60px, 9vw, 108px);
+        --pad: clamp(24px, 6vw, 48px);
+
+        /* Highlight: warm amber pencil mark, used sparingly */
+        --hl: #fff0a8;
+
+        /* 10 chip colours: each tag gets its own identity */
+        --c1-bg: #fef3c7;
+        --c1-ink: #78500a; /* Reliable Systems  */
+        --c2-bg: #d1fae5;
+        --c2-ink: #065f46; /* API Design        */
+        --c3-bg: #fce7f3;
+        --c3-ink: #831843; /* Cloud Infra       */
+        --c4-bg: #e0e7ff;
+        --c4-ink: #3730a3; /* Fintech           */
+        --c5-bg: #f3e8ff;
+        --c5-ink: #6b21a8; /* AI Workflows      */
+        --c6-bg: #cffafe;
+        --c6-ink: #155e75; /* EdTech            */
+        --c7-bg: #fef9c3;
+        --c7-ink: #713f12; /* Telecom           */
+        --c8-bg: #dcfce7;
+        --c8-ink: #14532d; /* PostgreSQL        */
+        --c9-bg: #ffe4e6;
+        --c9-ink: #881337; /* React / Next.js   */
+        --c10-bg: #f1f5f9;
+        --c10-ink: #334155; /* Node.js / Python  */
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.75;
+        font-weight: 300;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* ── NAV ─────────────────────────────────────────── */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        background: rgba(249, 248, 244, 0.93);
+        backdrop-filter: blur(14px) saturate(160%);
+        border-bottom: 1px solid var(--line);
+        height: 60px;
+        display: flex;
+        align-items: center;
+        padding: 0 var(--pad);
+        justify-content: space-between;
+      }
+      .nav-logo {
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        color: var(--ink);
+        text-decoration: none;
+        letter-spacing: -0.01em;
+      }
+      .nav-links {
+        display: flex;
+        gap: 32px;
+        list-style: none;
+      }
+      .nav-links a {
+        font-size: 0.78rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+        text-decoration: none;
+        transition: color 0.18s;
+      }
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--ink);
+      }
+      .nav-toggle {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 4px;
+      }
+      .nav-toggle span {
+        display: block;
+        width: 22px;
+        height: 1.5px;
+        background: var(--ink);
+        border-radius: 2px;
+        transition: all 0.28s;
+      }
+
+      /* ── LAYOUT ──────────────────────────────────────── */
+      main {
+        max-width: var(--max);
+        margin: 0 auto;
+        padding: 0 var(--pad);
+      }
+      section {
+        padding: var(--gap) 0;
+        border-bottom: 1px solid var(--line);
+      }
+      section:last-child {
+        border-bottom: none;
+      }
+
+      .label {
+        font-size: 0.7rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+        margin-bottom: 48px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .label::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+
+      /* ── HERO ────────────────────────────────────────── */
+      #hero {
+        padding-top: calc(60px + var(--gap));
+        padding-bottom: var(--gap);
+      }
+
+      .avail {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        font-size: 0.82rem;
+        color: var(--ink-2);
+        letter-spacing: 0.03em;
+        margin-bottom: 32px;
+      }
+      .dot {
+        width: 7px;
+        height: 7px;
+        background: #4caf7d;
+        border-radius: 50%;
+        flex-shrink: 0;
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.35;
+          transform: scale(0.72);
+        }
+      }
+
+      .hero-name {
+        font-family: var(--serif);
+        font-size: clamp(3rem, 7.5vw, 4.4rem);
+        line-height: 1.04;
+        letter-spacing: -0.025em;
+        color: var(--ink);
+        margin-bottom: 26px;
+      }
+      .hero-name em {
+        font-style: italic;
+        color: var(--ink-2);
+      }
+
+      .hero-tagline {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+        color: var(--ink-2);
+        margin-bottom: 24px;
+        letter-spacing: -0.01em;
+        line-height: 1.5;
+      }
+
+      .hero-desc {
+        font-size: 1.05rem;
+        color: var(--ink-2);
+        max-width: 580px;
+        line-height: 1.85;
+        margin-bottom: 44px;
+      }
+
+      .hero-actions {
+        display: flex;
+        gap: 28px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .btn-primary {
+        display: inline-block;
+        padding: 11px 26px;
+        background: var(--ink);
+        color: var(--bg);
+        font-family: var(--sans);
+        font-size: 0.8rem;
+        font-weight: 400;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        text-decoration: none;
+        border-radius: 2px;
+        transition: opacity 0.18s;
+      }
+      .btn-primary:hover {
+        opacity: 0.75;
+      }
+      .tlink {
+        font-size: 0.9rem;
+        color: var(--ink-2);
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1px;
+        transition:
+          color 0.18s,
+          border-color 0.18s;
+      }
+      .tlink:hover {
+        color: var(--ink);
+        border-color: var(--ink-2);
+      }
+
+      .hero-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0;
+        margin-top: 60px;
+        padding-top: 36px;
+        border-top: 1px solid var(--line);
+      }
+      .stat {
+        flex: 1 1 130px;
+        padding-right: 36px;
+        margin-right: 36px;
+        border-right: 1px solid var(--line);
+      }
+      .stat:last-child {
+        border-right: none;
+        padding-right: 0;
+        margin-right: 0;
+      }
+      .stat-n {
+        font-family: var(--serif);
+        font-size: 2.1rem;
+        line-height: 1;
+        color: var(--ink);
+        margin-bottom: 5px;
+      }
+      .stat-l {
+        font-size: 0.76rem;
+        color: var(--ink-3);
+        letter-spacing: 0.03em;
+      }
+
+      /* ── HIGHLIGHT ───────────────────────────────────── */
+      mark {
+        background: var(--hl);
+        color: var(--ink);
+        padding: 0.5px 4px;
+        border-radius: 2px;
+        font-weight: 400;
+      }
+
+      /* ── ABOUT ───────────────────────────────────────── */
+      .about-text {
+        font-size: 1.05rem;
+        color: var(--ink-2);
+        line-height: 1.9;
+        max-width: 640px;
+      }
+      .about-text a {
+        color: var(--ink);
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-top: 36px;
+      }
+      .chip {
+        display: inline-block;
+        padding: 6px 16px;
+        border-radius: 100px;
+        font-size: 0.8rem;
+        letter-spacing: 0.02em;
+        font-weight: 400;
+      }
+      .chip-1 {
+        background: var(--c1-bg);
+        color: var(--c1-ink);
+      }
+      .chip-2 {
+        background: var(--c2-bg);
+        color: var(--c2-ink);
+      }
+      .chip-3 {
+        background: var(--c3-bg);
+        color: var(--c3-ink);
+      }
+      .chip-4 {
+        background: var(--c4-bg);
+        color: var(--c4-ink);
+      }
+      .chip-5 {
+        background: var(--c5-bg);
+        color: var(--c5-ink);
+      }
+      .chip-6 {
+        background: var(--c6-bg);
+        color: var(--c6-ink);
+      }
+      .chip-7 {
+        background: var(--c7-bg);
+        color: var(--c7-ink);
+      }
+      .chip-8 {
+        background: var(--c8-bg);
+        color: var(--c8-ink);
+      }
+      .chip-9 {
+        background: var(--c9-bg);
+        color: var(--c9-ink);
+      }
+      .chip-10 {
+        background: var(--c10-bg);
+        color: var(--c10-ink);
+      }
+
+      /* ── SKILLS ──────────────────────────────────────── */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+        gap: 36px 44px;
+      }
+      .sg h3 {
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+        margin-bottom: 12px;
+        font-weight: 500;
+      }
+      .sg p {
+        font-size: 0.94rem;
+        color: var(--ink-2);
+        line-height: 1.85;
+      }
+
+      /* ── EXPERIENCE ──────────────────────────────────── */
+      .exp-list {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+      }
+      .exp-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 5px;
+      }
+      .exp-company {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .exp-logo {
+        width: 34px;
+        height: 34px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        object-fit: contain;
+        padding: 5px;
+        flex-shrink: 0;
+      }
+      .exp-co {
+        font-family: var(--serif);
+        font-size: 1.3rem;
+        color: var(--ink);
+        text-decoration: none;
+        transition: color 0.18s;
+      }
+      .exp-co:hover {
+        color: var(--ink-2);
+      }
+      .exp-link-label {
+        font-family: var(--sans);
+        font-size: 0.76rem;
+        font-weight: 300;
+        color: var(--ink-3);
+        letter-spacing: 0.03em;
+        white-space: nowrap;
+      }
+      .exp-co:hover .exp-link-label {
+        color: var(--ink-2);
+      }
+      .exp-period {
+        font-size: 0.78rem;
+        color: var(--ink-3);
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+        padding-top: 6px;
+      }
+      .exp-role {
+        font-size: 0.84rem;
+        color: var(--ink-3);
+        letter-spacing: 0.02em;
+        margin-bottom: 20px;
+      }
+      .exp-narrative {
+        display: grid;
+        gap: 12px;
+        color: var(--ink-2);
+        font-size: 0.95rem;
+        line-height: 1.75;
+      }
+      .exp-narrative strong {
+        color: var(--ink);
+        font-weight: 500;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 2px 10px;
+        border-radius: 100px;
+        font-size: 0.66rem;
+        letter-spacing: 0.06em;
+        margin-left: 10px;
+        vertical-align: middle;
+      }
+      .b-cur {
+        background: var(--c2-bg);
+        color: var(--c2-ink);
+      }
+      .b-oss {
+        background: var(--line);
+        color: var(--ink-2);
+      }
+      .b-int {
+        background: var(--c9-bg);
+        color: var(--c9-ink);
+      }
+      .b-edu {
+        background: var(--c1-bg);
+        color: var(--c1-ink);
+      }
+
+      ul.bullets {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+      }
+      ul.bullets li {
+        font-size: 0.95rem;
+        color: var(--ink-2);
+        padding-left: 22px;
+        position: relative;
+        line-height: 1.78;
+      }
+      ul.bullets li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        color: var(--line);
+        font-size: 0.82rem;
+        top: 2px;
+      }
+
+      /* ── PROJECTS ────────────────────────────────────── */
+      .projects-grid {
+        display: grid;
+        gap: 22px;
+      }
+      .pcard {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 36px;
+        transition:
+          border-color 0.22s,
+          box-shadow 0.22s;
+      }
+      .pcard:hover {
+        border-color: var(--ink-3);
+        box-shadow: 0 8px 32px rgba(26, 26, 24, 0.07);
+      }
+      .pcard-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 14px;
+        gap: 16px;
+      }
+      .pcard-name {
+        font-family: var(--serif);
+        font-size: 1.2rem;
+        color: var(--ink);
+      }
+      .plinks {
+        display: flex;
+        gap: 14px;
+        flex-shrink: 0;
+      }
+      .plinks a {
+        font-size: 0.78rem;
+        color: var(--ink-3);
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1px;
+        transition:
+          color 0.18s,
+          border-color 0.18s;
+        letter-spacing: 0.03em;
+      }
+      .plinks a:hover {
+        color: var(--ink);
+        border-color: var(--ink-2);
+      }
+      .pdesc {
+        font-size: 0.94rem;
+        color: var(--ink-2);
+        line-height: 1.82;
+        margin-bottom: 22px;
+      }
+      .ptags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tag {
+        font-size: 0.73rem;
+        color: var(--ink-2);
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 3px;
+        padding: 3px 10px;
+        letter-spacing: 0.02em;
+      }
+
+      /* ── WRITING ─────────────────────────────────────── */
+      .writing-intro {
+        font-size: 0.97rem;
+        color: var(--ink-2);
+        max-width: 520px;
+        margin-bottom: 44px;
+        line-height: 1.85;
+      }
+      .blog-list {
+        display: flex;
+        flex-direction: column;
+      }
+      .bitem {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 24px;
+        padding: 24px 0;
+        border-bottom: 1px solid var(--line);
+        text-decoration: none;
+        transition: opacity 0.18s;
+      }
+      .bitem:first-child {
+        border-top: 1px solid var(--line);
+      }
+      .bitem:last-child {
+        border-bottom: none;
+      }
+      .bitem:hover {
+        opacity: 0.68;
+      }
+      .bleft {
+        flex: 1;
+        min-width: 0;
+      }
+      .btag {
+        display: inline-block;
+        padding: 2px 10px;
+        border-radius: 100px;
+        font-size: 0.64rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        margin-bottom: 9px;
+      }
+      .btitle {
+        font-family: var(--serif);
+        font-size: 1.1rem;
+        color: var(--ink);
+        line-height: 1.4;
+        margin-bottom: 6px;
+      }
+      .bexcerpt {
+        font-size: 0.83rem;
+        color: var(--ink-3);
+        line-height: 1.72;
+      }
+      .bright {
+        flex-shrink: 0;
+        text-align: right;
+      }
+      .bmeta {
+        font-size: 0.72rem;
+        color: var(--ink-3);
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+
+      /* ── CONTACT ─────────────────────────────────────── */
+      .contact-intro {
+        font-size: 1.05rem;
+        color: var(--ink-2);
+        max-width: 480px;
+        margin-bottom: 48px;
+        line-height: 1.85;
+      }
+      .clinks {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .crow {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .crow-l {
+        font-size: 0.7rem;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+        width: 84px;
+        flex-shrink: 0;
+      }
+      .crow a {
+        font-size: 0.97rem;
+        color: var(--ink);
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1px;
+        transition:
+          color 0.18s,
+          border-color 0.18s;
+      }
+      .crow a:hover {
+        color: var(--ink-2);
+        border-color: var(--ink-2);
+      }
+      .crow span {
+        font-size: 0.97rem;
+        color: var(--ink-2);
+      }
+
+      /* ── FOOTER ──────────────────────────────────────── */
+      footer {
+        max-width: var(--max);
+        margin: 0 auto;
+        padding: 40px var(--pad);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      footer p {
+        font-size: 0.78rem;
+        color: var(--ink-3);
+      }
+      footer a {
+        font-size: 0.78rem;
+        color: var(--ink-3);
+        text-decoration: none;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        transition: color 0.18s;
+      }
+      footer a:hover {
+        color: var(--ink);
+      }
+
+      /* ── SCROLL REVEAL ───────────────────────────────── */
+      .fade {
+        opacity: 1;
+        transform: none;
+      }
+      .fade.in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* ── MOBILE ──────────────────────────────────────── */
+      @media (max-width: 620px) {
+        .nav-toggle {
+          display: flex;
+        }
+        .nav-links {
+          display: none;
+          position: fixed;
+          top: 60px;
+          left: 0;
+          right: 0;
+          background: var(--bg);
+          border-bottom: 1px solid var(--line);
+          flex-direction: column;
+          padding: 24px var(--pad);
+          gap: 20px;
+        }
+        .nav-links.open {
+          display: flex;
+        }
+        .stat {
+          flex: 1 1 110px;
+          padding-right: 20px;
+          margin-right: 20px;
+        }
+        .skills-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .pcard-head {
+          flex-direction: column;
+          gap: 8px;
+        }
+        .pcard {
+          padding: 24px;
+        }
+        .bitem {
+          flex-direction: column;
+          gap: 6px;
+        }
+        .bright {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a href="#hero" class="nav-logo">Maxwell Duedu</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" onclick="closeNav()">About</a></li>
+        <li><a href="#skills" onclick="closeNav()">Skills</a></li>
+        <li><a href="#experience" onclick="closeNav()">Experience</a></li>
+        <li><a href="#writing" onclick="closeNav()">Writing</a></li>
+        <li><a href="#education" onclick="closeNav()">Education</a></li>
+        <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero">
+        <div class="avail">
+          <span class="dot"></span>Based in Greater Accra, Ghana
+        </div>
+        <h1 class="hero-name">Maxwell<br /><em>Duedu</em></h1>
+        <p class="hero-tagline">
+          I build systems where reliability has to hold across every layer.
+        </p>
+        <p class="hero-desc">
+          Ghana-based software engineer preparing for Crossref's Senior Software Developer role. I build and maintain production systems across APIs, databases, cloud infrastructure, testing, and AI-assisted workflows, with a focus on dependable services that people can trust.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Get in touch</a>
+          <a href="https://github.com/BaduDueduMaxwell" target="_blank" rel="noopener" class="tlink">GitHub ↗</a>
+          <a
+            href="https://docs.google.com/document/d/11gRZcMktYkwmNm0z510uZqKd37dWfP1emYWlAySscTQ/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            class="tlink"
+            >Resume ↗</a
+          >
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-n">4.5+</div>
+            <div class="stat-l">Years building software</div>
+          </div>
+          <div class="stat">
+            <div class="stat-n">309</div>
+            <div class="stat-l">Documented messaging checks</div>
+          </div>
+          <div class="stat">
+            <div class="stat-n">40,000+</div>
+            <div class="stat-l">Learners supported</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <p class="label">About</p>
+        <p class="about-text fade">
+          I'm Maxwell, a software engineer based in Accra.
+          <br /><br />
+          Much of my recent work involves failures that cross several layers:
+          telecom callbacks, realtime messaging state, database reads, cloud
+          services, and AI-assisted workflows. I enjoy following those problems
+          past the first visible symptom and making the resulting change
+          testable.
+          <br /><br />
+          I use coding agents throughout development, but I keep responsibility
+          for understanding each change, its failure modes, and the evidence
+          that it works. Explore
+          <a
+            href="https://github.com/BaduDueduMaxwell"
+            target="_blank"
+            rel="noopener"
+            class="tlink"
+            ><strong>my GitHub</strong></a
+          >
+          to see what I've been building.
+        </p>
+        <div class="chips">
+          <span class="chip chip-1">Production Reliability</span>
+          <span class="chip chip-2">Realtime Messaging</span>
+          <span class="chip chip-3">Telecom Systems</span>
+          <span class="chip chip-4">AI-Assisted Engineering</span>
+          <span class="chip chip-5">Testing &amp; Quality</span>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <p class="label">Skills</p>
+        <div class="skills-grid">
+          <div class="sg fade">
+            <h3>Application Development</h3>
+            <p>
+              Java, JVM, Spring Boot, TypeScript, JavaScript, Python, React, Next.js, Angular, Node.js,
+              NestJS, REST APIs, GraphQL, WebSockets
+            </p>
+          </div>
+          <div class="sg fade">
+            <h3>Data &amp; Backend Systems</h3>
+            <p>
+              PostgreSQL, MariaDB, Prisma, MongoDB, Firestore, Firebase Realtime
+              Database, relational modelling, indexed queries, asynchronous
+              processing
+            </p>
+          </div>
+          <div class="sg fade">
+            <h3>Testing &amp; Reliability</h3>
+            <p>
+              TDD, Jest, React Testing Library, Cypress, Playwright, Vitest,
+              Firebase Emulators, Grafana, production debugging
+            </p>
+          </div>
+          <div class="sg fade">
+            <h3>Cloud &amp; Delivery</h3>
+            <p>
+              Docker, Gradle, Google Cloud Run, Secret Manager, GitHub Actions CI/CD,
+              Vercel, Cloudflare, Nginx
+            </p>
+          </div>
+          <div class="sg fade">
+            <h3>AI-Assisted Engineering</h3>
+            <p>
+              Codex, Claude Code, agent instruction design, LangGraph, LangChain, Ollama, Gemma,
+              EmbeddingGemma, Gemini, evaluation workflows
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience">
+        <p class="label">Experience</p>
+        <div class="exp-list">
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <div class="exp-company">
+                <img class="exp-logo" src="https://www.google.com/s2/favicons?domain=metaschoolai.com&amp;sz=64" alt="" />
+                <a
+                  href="https://metaschoolai.com/"
+                  target="_blank"
+                  rel="noopener"
+                  class="exp-co"
+                  >Metaschool AI
+                  <span class="exp-link-label">· Website ↗</span></a
+                >
+              </div>
+              <span class="exp-period">Apr 2026 - Present</span>
+            </div>
+            <p class="exp-role">
+              Software Engineer (Contract) · Greater Accra · EdTech Platform
+            </p>
+            <div class="exp-narrative">
+              <p><strong>The product.</strong> Metaschool AI delivers learning through web and telecom channels, including USSD, SMS, and WhatsApp.</p>
+              <p><strong>My work.</strong> I helped ship and stabilise the channel infrastructure for 40,000+ learners, working across NestJS, Next.js, Cloud Run, telecom callbacks, authentication, deployment configuration, and AI curriculum workflows.</p>
+            </div>
+          </div>
+
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <div class="exp-company">
+                <img class="exp-logo" src="https://www.google.com/s2/favicons?domain=beta.areabox.ng&amp;sz=64" alt="" />
+                <a
+                  href="https://beta.areabox.ng/"
+                  target="_blank"
+                  rel="noopener"
+                  class="exp-co"
+                  >Areabox
+                  <span class="exp-link-label">· Website ↗</span></a
+                >
+              </div>
+              <span class="exp-period">Apr 2025 - Present</span>
+            </div>
+            <p class="exp-role">
+              Full Stack Engineer · Remote
+            </p>
+            <div class="exp-narrative">
+              <p><strong>The product.</strong> Areabox combines realtime messaging, marketplace listings, wallet flows, media, notifications, and AI-assisted moderation.</p>
+              <p><strong>My work.</strong> I contribute across the frontend, backend, databases, and AI pipelines. My recent focus has been messaging state, Firestore reads, server-authoritative operations, production incidents, and moderation across 26 topics.</p>
+            </div>
+          </div>
+
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <div class="exp-company">
+                <img class="exp-logo" src="https://www.google.com/s2/favicons?domain=alxafrica.com&amp;sz=64" alt="" />
+                <a
+                  href="https://www.alxafrica.com/"
+                  target="_blank"
+                  rel="noopener"
+                  class="exp-co"
+                  >ALX Africa
+                  <span class="exp-link-label">· Website ↗</span></a
+                >
+              </div>
+              <span class="exp-period">Aug 2023 - Jan 2025</span>
+            </div>
+            <p class="exp-role">Full Stack Engineer · Remote</p>
+            <div class="exp-narrative">
+              <p><strong>The programme.</strong> ALX provided project-based software engineering training across backend development, databases, automation, and collaborative delivery.</p>
+              <p><strong>My work.</strong> I built a Node.js, Express, and MongoDB e-commerce backend with 25 REST endpoints, JWT authentication, role-based access, and Paystack integration.</p>
+            </div>
+          </div>
+
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <div class="exp-company">
+                <img class="exp-logo" src="https://www.google.com/s2/favicons?domain=oppia.org&amp;sz=64" alt="" />
+                <a
+                  href="https://www.oppia.org/"
+                  target="_blank"
+                  rel="noopener"
+                  class="exp-co"
+                  >Oppia
+                  <span class="exp-link-label">· Website ↗</span></a
+                >
+                <span class="badge b-oss">Open Source</span>
+              </div>
+              <span class="exp-period">Apr 2024 - Sep 2024</span>
+            </div>
+            <p class="exp-role">
+              Frontend Engineer · Remote · E-Learning (100+ countries)
+            </p>
+            <div class="exp-narrative">
+              <p><strong>The product.</strong> Oppia is an open-source learning platform designed to make effective education more accessible.</p>
+              <p><strong>My work.</strong> I contributed reusable Angular components, asynchronous data-fetching improvements, REST API integration, and WCAG 2.1 accessibility changes across core lesson pages.</p>
+            </div>
+          </div>
+
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <div class="exp-company">
+                <img class="exp-logo" src="https://www.google.com/s2/favicons?domain=wewire.com&amp;sz=64" alt="" />
+                <a
+                  href="https://www.wewire.com/"
+                  target="_blank"
+                  rel="noopener"
+                  class="exp-co"
+                  >Wewire Africa
+                  <span class="exp-link-label">· Website ↗</span></a
+                >
+                <span class="badge b-int">Internship</span>
+              </div>
+              <span class="exp-period">May 2023 - Sep 2023</span>
+            </div>
+            <p class="exp-role">
+              Frontend Engineer · Global Payment Collection
+            </p>
+            <div class="exp-narrative">
+              <p><strong>The product.</strong> Wewire provides payment infrastructure for businesses collecting and moving money across markets.</p>
+              <p><strong>My work.</strong> I worked on conversion-critical frontend journeys, Webpack performance, code splitting, lazy loading, REST API error handling, and regression coverage with Jest and React Testing Library.</p>
+            </div>
+          </div>
+
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <div class="exp-company">
+                <img class="exp-logo" src="https://www.google.com/s2/favicons?domain=ogateway.io&amp;sz=64" alt="" />
+                <a
+                  href="http://ogateway.io/"
+                  target="_blank"
+                  rel="noopener"
+                  class="exp-co"
+                  >Open Gateway
+                  <span class="exp-link-label">· Website ↗</span></a
+                >
+                <span class="badge b-int">Internship</span>
+              </div>
+              <span class="exp-period">Jan 2023 - May 2023</span>
+            </div>
+            <p class="exp-role">Frontend Engineer · Payment Solutions</p>
+            <div class="exp-narrative">
+              <p><strong>The product.</strong> Open Gateway builds payment and authentication experiences for connected users.</p>
+              <p><strong>My work.</strong> I built an accessible time-based OTP interface, fixed input behaviour affecting copy, paste, and deletion, reduced redundant API calls, and refactored the flow into reusable modules.</p>
+            </div>
+          </div>
+
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <div class="exp-company">
+                <span class="exp-co" style="cursor: default">SJS Awareness UK</span>
+                <span class="badge b-oss">Volunteer</span>
+              </div>
+              <span class="exp-period">Jan 2022 - Present</span>
+            </div>
+            <p class="exp-role">Volunteer Software Engineer · Public Health Nonprofit</p>
+            <div class="exp-narrative">
+              <p><strong>The organisation.</strong> SJS Awareness UK raises awareness of Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis while supporting survivors, families, volunteers, healthcare professionals, and research stakeholders.</p>
+              <p><strong>My work.</strong> I maintain digital experiences across JavaScript, Python, WordPress, Wix, Joomla, and n8n, supporting public information, content management, and workflow automation.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- WRITING -->
+      <section id="writing">
+        <p class="label">Writing</p>
+        <p class="writing-intro fade">
+          Notes from my learning and engineering work, published on
+          <a
+            href="https://medium.com/@duedumaxwell43"
+            target="_blank"
+            rel="noopener"
+            class="tlink"
+            >Medium</a
+          >.
+        </p>
+        <div class="blog-list">
+          <a
+            href="https://medium.com/@duedumaxwell43/python-common-errors-part-1-c1e5a03c67d8"
+            target="_blank"
+            rel="noopener"
+            class="bitem fade"
+          >
+            <div class="bleft">
+              <span class="btag chip-3">Python</span>
+              <div class="btitle">Python Common Errors: Part 1</div>
+              <div class="bexcerpt">
+                A practical guide to common Python errors, what they mean, and
+                how to fix them.
+              </div>
+            </div>
+            <div class="bright">
+              <div class="bmeta">Dec 14, 2023 · Medium ↗</div>
+            </div>
+          </a>
+          <a
+            href="https://medium.com/@duedumaxwell43/understanding-python-if-and-else-statements-a-comprehensive-guide-efcc566e6cc0"
+            target="_blank"
+            rel="noopener"
+            class="bitem fade"
+          >
+            <div class="bleft">
+              <span class="btag chip-2">Python</span>
+              <div class="btitle">
+                Understanding Python If and Else Statements
+              </div>
+              <div class="bexcerpt">
+                A walkthrough of conditional logic in Python, from the basics
+                to useful edge cases.
+              </div>
+            </div>
+            <div class="bright">
+              <div class="bmeta">Sep 16, 2023 · Medium ↗</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education">
+        <p class="label">Education &amp; Training</p>
+        <div class="exp-list">
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <span class="exp-co" style="cursor: default">Kibo School of Technology</span>
+              <span class="exp-period">Jul 2023 - Jul 2024</span>
+            </div>
+            <p class="exp-role">Diploma in Computer Science</p>
+          </div>
+          <div class="exp-item fade">
+            <div class="exp-head">
+              <span class="exp-co" style="cursor: default">Codetrain Africa</span>
+              <span class="exp-period">Oct 2022 - Oct 2023</span>
+            </div>
+            <p class="exp-role">Software Engineering Programme</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <p class="label">Contact</p>
+        <p class="contact-intro fade">
+          I'm based in Greater Accra and open to remote software engineering roles. I’m especially interested in mission-driven teams building reliable, maintainable open infrastructure and services that improve access to knowledge.
+        </p>
+        <div class="clinks">
+          <div class="crow">
+            <span class="crow-l">Email</span
+            ><a href="mailto:duedumaxwell63@gmail.com"
+              >duedumaxwell63@gmail.com</a
+            >
+          </div>
+          <div class="crow">
+            <span class="crow-l">LinkedIn</span
+            ><a
+              href="https://www.linkedin.com/in/maxwellduedu/"
+              target="_blank"
+              rel="noopener"
+              >linkedin.com/in/maxwellduedu</a
+            >
+          </div>
+          <div class="crow">
+            <span class="crow-l">GitHub</span
+            ><a
+              href="https://github.com/BaduDueduMaxwell"
+              target="_blank"
+              rel="noopener"
+              >github.com/BaduDueduMaxwell</a
+            >
+          </div>
+          <div class="crow">
+            <span class="crow-l">Medium</span
+            ><a
+              href="https://medium.com/@duedumaxwell43"
+              target="_blank"
+              rel="noopener"
+              >medium.com/@duedumaxwell43</a
+            >
+          </div>
+          <div class="crow">
+            <span class="crow-l">Location</span
+            ><span
+              >Greater Accra, Ghana · UTC+0 · Open to on-site and remote
+              roles</span
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Maxwell Duedu</p>
+      <a href="#hero">Back to top ↑</a>
+    </footer>
+
+    <script>
+      function toggleNav() {
+        const links = document.getElementById("navLinks");
+        const button = document.querySelector(".nav-toggle");
+        const isOpen = links.classList.toggle("open");
+        button.setAttribute("aria-expanded", String(isOpen));
+      }
+      function closeNav() {
+        document.getElementById("navLinks").classList.remove("open");
+        document
+          .querySelector(".nav-toggle")
+          .setAttribute("aria-expanded", "false");
+      }
+
+      const sections = document.querySelectorAll("section[id]");
+      const navAs = document.querySelectorAll(".nav-links a");
+      window.addEventListener(
+        "scroll",
+        () => {
+          let cur = "";
+          sections.forEach((s) => {
+            if (window.scrollY >= s.offsetTop - 80) cur = s.id;
+          });
+          navAs.forEach((a) =>
+            a.classList.toggle("active", a.getAttribute("href") === "#" + cur),
+          );
+        },
+        { passive: true },
+      );
+    </script>
+  </body>
+</html>
